@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Teamkarten Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="controls">
+    <h2>Teamdaten</h2>
+    <label>Teamname</label>
+    <input id="teamName" type="text" placeholder="Teamname">
+    <label>Teamfarbe</label>
+    <input id="teamColor" type="color" value="#1f7a1f">
+    <label>Teamliga</label>
+    <select id="leagueInput">
+      <option value="Liga 1">Liga 1</option>
+      <option value="Liga 2">Liga 2</option>
+      <option value="Liga 3">Liga 3</option>
+	  <option value="Liga 4">Liga 4</option>
+	  <option value="Liga 5">Liga 5</option>
+    </select>
+    <label>Teamspruch</label>
+    <input id="teamMotto" type="text" placeholder="Team Slogan">
+    <label>Bild hochladen</label>
+    <input type="file" id="bgUpload" accept="image/*">
+    <label>Captain 1</label>
+    <input id="captain1" type="text">
+    <label>Captain 2</label>
+    <input id="captain2" type="text">
+    <h3>Mainteam</h3>
+    <input class="player" placeholder="Spieler 1">
+    <input class="player" placeholder="Spieler 2">
+    <input class="player" placeholder="Spieler 3">
+    <input class="player" placeholder="Spieler 4">
+    <input class="player" placeholder="Spieler 5">
+    <h3>Subs</h3>
+    <input class="sub" placeholder="Sub 1">
+    <input class="sub" placeholder="Sub 2">
+    <input class="sub" placeholder="Sub 3">
+	<input class="sub" placeholder="Sub 4">
+	<input class="sub" placeholder="Sub 5">
+	<input class="sub" placeholder="Sub 6">
+    <button id="updateCard">Update Karte</button>
+    <button id="downloadCard">Download</button>
+  </div>
+
+  <div class="preview">
+    <div class="card" id="card">
+      <img id="cardBg" class="bg">
+      <div class="side-bar" id="sideBar"></div>
+      <div class="badge" id="leagueBadge">Liga 1</div>
+
+      <div class="players">
+        <h3>Mainteam</h3>
+        <ul id="previewPlayers"></ul>
+        <h4>Subs</h4>
+        <ul id="previewSubs"></ul>
+      </div>
+
+      <div class="info-circle" id="infoCircle">
+        <p id="previewCaptains">Captains: —</p>
+        <p class="motto" id="previewMotto">Team Slogan</p>
+      </div>
+
+      <h1 id="previewTeam">Teamname</h1>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
